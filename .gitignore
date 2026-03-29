@@ -1,0 +1,58 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+.venvl/
+venv/
+env/
+ENV/
+
+# Local caches / logs
+*.log
+nohup.out
+
+# Dataset cache files
+*.cache
+
+# Ignore model weights only
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.tflite
+*.pb
+
+# Training/export weight directories
+runs/**/weights/
+export/weights/
+
+# Generated test/export artifacts
+notebooks/for_test/*.pkl
+export/results*.json
+export/*.npy
+
+# Existing local-only artifacts already being excluded
+*.png
+*.jpg
+*.xlsx
+*.csv
+
+runs/
+*/.export/
+*/notebooks/for_test/
+*/notebooks/facebank/
